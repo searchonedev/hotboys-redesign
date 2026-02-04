@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="World Famous Hot Boys - Oakland's hottest Nashville hot chicken. Crispy, spicy, unforgettable. Order online for pickup or delivery.">
+    <title>World Famous Hot Boys | Oakland Hot Chicken</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        🔥 FREE DELIVERY on orders over $30 — Use code HOTBOYS at checkout 🔥
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-fire">🔥</span>
+                HOT<span class="logo-accent">BOYS</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#heat">Heat Levels</a></li>
+                <li><a href="#locations">Locations</a></li>
+                <li><a href="#about">Our Story</a></li>
+            </ul>
+            <a href="#order" class="btn btn-order">ORDER NOW</a>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="fire-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>OAKLAND'S <span class="text-fire">HOTTEST</span> CHICKEN</h1>
+                <p class="hero-subtitle">Nashville hot chicken done right. Crispy. Spicy. Unforgettable. We dare you to try the Hot Boys heat.</p>
+                <div class="hero-cta">
+                    <a href="#order" class="btn btn-primary">
+                        🔥 Order Now
+                    </a>
+                    <a href="#menu" class="btn btn-secondary">See Menu</a>
+                </div>
+                <div class="hero-badges">
+                    <div class="badge">
+                        <span class="badge-icon">⭐</span>
+                        <span>4.8 on Yelp</span>
+                    </div>
+                    <div class="badge">
+                        <span class="badge-icon">📍</span>
+                        <span>3 Locations</span>
+                    </div>
+                    <div class="badge">
+                        <span class="badge-icon">🏆</span>
+                        <span>Best Hot Chicken 2024</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="chicken-showcase">
+                    <div class="showcase-card">
+                        <div class="food-placeholder">
+                            <span>🍗</span>
+                            <p>Nashville Hot Sando</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Heat Levels Section -->
+    <section id="heat" class="heat-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>CHOOSE YOUR <span class="text-fire">HEAT</span></h2>
+                <p>From mild to "sign a waiver" — we've got a level for everyone</p>
+            </div>
+            <div class="heat-levels">
+                <div class="heat-card" data-level="1">
+                    <div class="heat-flames">🔥</div>
+                    <h3>Country</h3>
+                    <p>No heat, all flavor. Perfect for beginners.</p>
+                    <div class="heat-bar"><span style="width: 20%"></span></div>
+                </div>
+                <div class="heat-card" data-level="2">
+                    <div class="heat-flames">🔥🔥</div>
+                    <h3>Mild</h3>
+                    <p>A gentle warmth. You can still taste your food.</p>
+                    <div class="heat-bar"><span style="width: 40%"></span></div>
+                </div>
+                <div class="heat-card" data-level="3">
+                    <div class="heat-flames">🔥🔥🔥</div>
+                    <h3>Medium</h3>
+                    <p>Now we're talking. Solid kick, respectable sweat.</p>
+                    <div class="heat-bar"><span style="width: 60%"></span></div>
+                </div>
+                <div class="heat-card" data-level="4">
+                    <div class="heat-flames">🔥🔥🔥🔥</div>
+                    <h3>Hot</h3>
+                    <p>You'll feel this one. Bring napkins for your forehead.</p>
+                    <div class="heat-bar"><span style="width: 80%"></span></div>
+                </div>
+                <div class="heat-card featured" data-level="5">
+                    <div class="heat-badge">Fan Favorite</div>
+                    <div class="heat-flames">🔥🔥🔥🔥🔥</div>
+                    <h3>Hot Boys Hot</h3>
+                    <p>Our signature. Pain and pleasure in perfect balance.</p>
+                    <div class="heat-bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="heat-card danger" data-level="6">
+                    <div class="heat-badge danger-badge">⚠️ WAIVER</div>
+                    <div class="heat-flames">☠️</div>
+                    <h3>XXX Hot</h3>
+                    <p>Requires a signed waiver. No refunds. No regrets.</p>
+                    <div class="heat-bar danger-bar"><span style="width: 100%"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>THE <span class="text-fire">MENU</span></h2>
+                <p>Nashville hot chicken the way it should be</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <div class="food-placeholder large">
+                            <span>🍔</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Hot Chicken Sando</h3>
+                            <span class="price">$14</span>
+                        </div>
+                        <p>Crispy hot chicken thigh, pickles, slaw, spicy mayo on a brioche bun</p>
+                        <div class="menu-tags">
+                            <span class="tag">Best Seller</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <div class="food-placeholder large">
+                            <span>🍗</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Tenders (3pc)</h3>
+                            <span class="price">$12</span>
+                        </div>
+                        <p>Hand-breaded chicken tenders with your choice of heat</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <div class="food-placeholder large">
+                            <span>🍟</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Loaded Fries</h3>
+                            <span class="price">$10</span>
+                        </div>
+                        <p>Crispy fries topped with hot chicken bits, cheese, pickled jalapeños</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <div class="menu-image">
+                        <div class="food-placeholder large">
+                            <span>🥗</span>
+                        </div>
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3>Hot Chicken Salad</h3>
+                            <span class="price">$15</span>
+                        </div>
+                        <p>Mixed greens, hot chicken, ranch, pickled onions, cornbread croutons</p>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-cta">
+                <a href="#order" class="btn btn-primary">View Full Menu & Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations-section">
+        <div class="container">
+            <div class="section-header light">
+                <h2>FIND YOUR <span class="text-fire">FIX</span></h2>
+                <p>3 locations across the Bay Area</p>
+            </div>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3>Oakland - Grand Ave</h3>
+                    <p class="location-address">3550 Grand Ave, Oakland, CA 94610</p>
+                    <div class="location-hours">
+                        <p><strong>Hours:</strong></p>
+                        <p>Mon-Thu: 11am - 9pm</p>
+                        <p>Fri-Sat: 11am - 10pm</p>
+                        <p>Sun: 12pm - 8pm</p>
+                    </div>
+                    <div class="location-actions">
+                        <a href="#" class="btn btn-small">Get Directions</a>
+                        <a href="#order" class="btn btn-small btn-outline">Order Here</a>
+                    </div>
+                </div>
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3>Oakland - Temescal</h3>
+                    <p class="location-address">5000 Telegraph Ave, Oakland, CA 94609</p>
+                    <div class="location-hours">
+                        <p><strong>Hours:</strong></p>
+                        <p>Mon-Thu: 11am - 9pm</p>
+                        <p>Fri-Sat: 11am - 10pm</p>
+                        <p>Sun: 12pm - 8pm</p>
+                    </div>
+                    <div class="location-actions">
+                        <a href="#" class="btn btn-small">Get Directions</a>
+                        <a href="#order" class="btn btn-small btn-outline">Order Here</a>
+                    </div>
+                </div>
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3>San Francisco - Mission</h3>
+                    <p class="location-address">2500 Mission St, San Francisco, CA 94110</p>
+                    <div class="location-hours">
+                        <p><strong>Hours:</strong></p>
+                        <p>Mon-Thu: 11am - 9pm</p>
+                        <p>Fri-Sat: 11am - 11pm</p>
+                        <p>Sun: 12pm - 8pm</p>
+                    </div>
+                    <div class="location-actions">
+                        <a href="#" class="btn btn-small">Get Directions</a>
+                        <a href="#order" class="btn btn-small btn-outline">Order Here</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>THE <span class="text-fire">HOT BOYS</span> STORY</h2>
+                    <p class="about-lead">Started in Oakland. Built on heat.</p>
+                    <p>What started as a pop-up in 2018 has grown into the Bay Area's go-to spot for Nashville hot chicken. We're not trying to be fancy — we're trying to make the best damn hot chicken you've ever had.</p>
+                    <p>Every piece is hand-breaded, fried to order, and dipped in our signature cayenne-based spice blend. The recipe? That stays in the family.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Never frozen chicken</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>House-made spice blends</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Fried to order</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Oakland born & raised</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>👨‍🍳</span>
+                        <p>The Hot Boys Crew</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="reviews-section">
+        <div class="container">
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Best hot chicken in the Bay Area, hands down. The Hot Boys Hot level is perfect — painful but so worth it."</p>
+                    <div class="reviewer">
+                        <span class="reviewer-name">— Marcus T.</span>
+                        <span class="reviewer-source">Yelp</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Finally, real Nashville hot chicken in Oakland. The sando is ridiculous. I'm here every week."</p>
+                    <div class="reviewer">
+                        <span class="reviewer-name">— Jenny L.</span>
+                        <span class="reviewer-source">Google</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"I tried the XXX Hot and survived. Barely. But I'll be back. Totally worth the pain."</p>
+                    <div class="reviewer">
+                        <span class="reviewer-name">— DeShawn P.</span>
+                        <span class="reviewer-source">Instagram</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="order" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>READY TO FEEL THE <span class="text-fire">HEAT</span>?</h2>
+                <p>Order online for pickup or delivery. Your taste buds will thank you (eventually).</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large">🔥 Order for Pickup</a>
+                    <a href="#" class="btn btn-secondary btn-large">🚗 Order Delivery</a>
+                </div>
+                <div class="delivery-partners">
+                    <span>Available on:</span>
+                    <div class="partners">
+                        <span class="partner">DoorDash</span>
+                        <span class="partner">Uber Eats</span>
+                        <span class="partner">Grubhub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-fire">🔥</span>
+                        HOT<span class="logo-accent">BOYS</span>
+                    </a>
+                    <p>Oakland's hottest chicken since 2018.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="TikTok">🎵</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Menu</h4>
+                        <ul>
+                            <li><a href="#">Sandwiches</a></li>
+                            <li><a href="#">Tenders</a></li>
+                            <li><a href="#">Sides</a></li>
+                            <li><a href="#">Drinks</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">Our Story</a></li>
+                            <li><a href="#">Locations</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Catering</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">TikTok</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 World Famous Hot Boys. Oakland, CA. 🔥</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
